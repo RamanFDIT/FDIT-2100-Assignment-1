@@ -1,17 +1,16 @@
 import './App.css';
 import Header from '@/components/header/Header';
-import { Separator } from '@/components/ui/separator';
-import LatestPosts from '@/components/latestPosts/LatestPosts';
+import Divider from '@/components/divider/divider';
+import Tours from '@/components/tours/tours';
 
 function App() {
 
   return (
     <>
       <Header />
-      <Separator />
-      <LatestPosts />
+      <Divider />
+      <Tours />
     </>
   )
 }
-
 export default App;
